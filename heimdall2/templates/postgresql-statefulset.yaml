@@ -15,7 +15,7 @@ spec:
       app.kubernetes.io/component: postgresql
   template:
     metadata:
-      {{- with .Values.podAnnotations }}
+      {{- with .Values.postgresql.podAnnotations }}
       annotations:
         {{- toYaml . | nindent 8 }}
       {{- end }}
