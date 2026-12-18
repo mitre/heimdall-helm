@@ -191,12 +191,6 @@ certs:
 #      requests:
 #        cpu: 1000m
 #        memory: 8Gi
-#  securityContext:
-#    runAsRoot: true
-#  resources:
-#    limits:
-#      memory: "128Mi"
-#      cpu: "500m"
 
   name: heimdall-cacerts  # name of the configmap that will include all the certs' file contents
   certificates:
@@ -242,8 +236,7 @@ heimdall:
 #     className: ingress class name
 
 #     tls:
-#       - name: nginx
-#         secretName: ingress-secret
+#       - secretName: ingress-secret
 #         hosts:
 #           - heimdall.example.com
 
@@ -325,5 +318,5 @@ heimdall:
     timeoutSeconds: 15
     failureThreshold: 3
 
-  imagePullSecrets:
-#     - name: your-secret-name
+# imagePullSecrets:
+#   - name: your-secret-name
