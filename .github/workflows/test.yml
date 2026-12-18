@@ -295,6 +295,7 @@ jobs:
             --set-string apiKeySecret=template-test-api \
             --set-string externalUrl=https://heimdall.example.com \
             --set heimdall.ingress.enabled=true \
+            --set-string heimdall.ingress.className=alb \
             --set-string 'heimdall.ingress.hosts[0].host=heimdall.example.com' \
             > /tmp/heimdall-ingress.yaml
 
@@ -303,6 +304,7 @@ jobs:
           grep -q '^kind: StatefulSet$' /tmp/heimdall-embedded.yaml
           grep -q 'value: "db.example.com"' /tmp/heimdall-external.yaml
           grep -q '^kind: Ingress$' /tmp/heimdall-ingress.yaml
+          grep -q '^  ingressClassName: "alb"$' /tmp/heimdall-ingress.yaml
 
   # Stage 7: Runtime Lifecycle Scenarios
   lifecycle-test:
