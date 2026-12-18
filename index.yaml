@@ -18,6 +18,33 @@ entries:
           url: https://github.com/mitre/docs-mitre-inspec/raw/master/images/Heimdall_demo.gif
     apiVersion: v2
     appVersion: release-latest
+    created: "2026-12-18T17:59:00.632501379Z"
+    description: Heimdall is a security results visualization tool that lets you view,
+      store, and compare security scan results.
+    digest: 6d2cb6f16625970416ffcca526c13a9a912194ceadd35487c753eb0a44337b09
+    icon: https://raw.githubusercontent.com/mitre/heimdall2/master/apps/frontend/src/assets/logo.png
+    name: heimdall
+    type: application
+    urls:
+    - https://github.com/mitre/heimdall-helm/releases/download/heimdall-4.1.1/heimdall-4.1.1.tgz
+    version: 4.1.1
+  - annotations:
+      artifacthub.io/category: security
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: support
+          url: https://github.com/mitre/heimdall2-helm/issues
+        - name: Additional Security Automation Framework Resources
+          url: https://saf.mitre.org
+      artifacthub.io/maintainers: |
+        - name: MITRE SAF Team
+          email: saf@mitre.org
+      artifacthub.io/prerelease: "false"
+      artifacthub.io/screenshots: |
+        - title: Heimdall Security Data Visualization
+          url: https://github.com/mitre/docs-mitre-inspec/raw/master/images/Heimdall_demo.gif
+    apiVersion: v2
+    appVersion: release-latest
     created: "2026-10-30T22:06:47.134975889Z"
     description: Heimdall is a security results visualization tool that lets you view,
       store, and compare security scan results.
@@ -595,4 +622,4 @@ entries:
     urls:
     - https://github.com/mitre/heimdall2-helm/releases/download/heimdall-2.4.8/heimdall-2.4.8.tgz
     version: 2.4.8
-generated: "2026-10-30T22:06:47.135183845Z"
+generated: "2026-12-18T17:59:00.632599986Z"
