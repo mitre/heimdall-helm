@@ -103,7 +103,7 @@ spec:
             - name: UPGRADE_INSECURE_REQUESTS_DISABLED
               value: {{ .Values.upgradeInsecureRequestsDisabled | quote }}
             {{- end }}
-            {{- if .Values.maxFileUploadSize }}
+            {{- if ne .Values.maxFileUploadSize nil }}
             - name: MAX_FILE_UPLOAD_SIZE
               value: {{ .Values.maxFileUploadSize | quote }}
             {{- end }}
