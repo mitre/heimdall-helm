@@ -242,8 +242,7 @@ heimdall:
 #     className: ingress class name
 
 #     tls:
-#       - name: nginx
-#         secretName: ingress-secret
+#       - secretName: ingress-secret
 #         hosts:
 #           - heimdall.example.com
 
